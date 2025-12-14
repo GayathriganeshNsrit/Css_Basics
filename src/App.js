@@ -3,9 +3,11 @@ import CounterFiles from './Counterfiles/counterfiles.jsx';
 import {Route, Routes} from 'react-router-dom';
 import FunctionComponent from './FunctionalComponent/functionalcomponent.jsx';
 import ClassComponent from './ClassComponent/classcomponent.jsx';
+import NavComponent from './Nav/Nav.jsx';
 function App() {
   return (
    <>
+   <NavComponent/>
   <Routes> {/* Routes is a container component which holds all the individual route definitions */}
     <Route path='/' element={<CounterFiles/>}/> 
     {/*Route is a self closing tag where we give the paths using this tag. 
@@ -16,6 +18,7 @@ function App() {
     */}
     <Route path='/classcomponent' element={<ClassComponent/>}/>
     <Route path='/functioncomponent' element={<FunctionComponent/>}/>
+
     </Routes>
    </> // An anomoyous tag or home tag
   );
